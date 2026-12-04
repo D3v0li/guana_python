@@ -1,4 +1,4 @@
-''' Script que pede as 3 notas do aluno e seu nome calcule a media ea frequencia
+''' Script que pede as 3 notas do aluno e seu nome calcule a media e a frequencia
 e mostre se aluno foi reprovado, esta de recuperação ou reprovado'''
 
 nome = input("Digite o nome do aluno: ")
