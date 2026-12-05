@@ -1,4 +1,4 @@
-'''faça um programaque leia algo pelo teclado e mostre na tela o seu tipo 
+'''faça um programa que leia algo pelo teclado e mostre na tela o seu tipo 
 primitivo e todas as informações possiveis sobre ele.'''
 palavra=input("Digite algo: ")
 print(f"O tipo primitivo desse valor é {type(palavra)}")
